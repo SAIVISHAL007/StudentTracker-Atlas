@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import StudentForm from "./components/StudentForm";
 import LateList from "./components/LateList";
 import Record from "./components/Record";
@@ -206,6 +207,7 @@ function App() {
           </footer>
         </div>
       </div>
+      <SpeedInsights />
     </div>
   );
 }
