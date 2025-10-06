@@ -62,14 +62,14 @@ function App() {
                 marginBottom: "0.5rem",
                 textShadow: "0 2px 4px rgba(0,0,0,0.1)"
               }}>
-                🎓 Student Late Attendance Tracking
+                🎓 Student Late Tracking System
               </h1>
               <p style={{
                 color: "#6c757d",
                 fontSize: "1.1rem",
                 margin: "0"
               }}>
-                Mark students as late and track attendance
+                Mark students as late and track data
               </p>
             </div>
             <StudentForm />
